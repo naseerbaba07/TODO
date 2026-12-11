@@ -1,6 +1,6 @@
-# Todo Management System
+# BabaList – AI-Assisted Task Management System 
 
-A full-stack Todo Management System built using React, Spring Boot, and PostgreSQL (Neon DB).  
+A full-stack Task Management System built using React, Spring Boot, and PostgreSQL (Neon DB).  
 This project demonstrates full-stack development, REST API design, cloud database integration, and a polished modern UI.
 ---
 
